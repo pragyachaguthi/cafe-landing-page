@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Landing Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+            tailwind.config={
+                darkMode: "class",
+                theme:{
+                    extend:{
+                        colors:{
+                        primary: "#6F4E37",
+                        secondary: "#F5E6D3",
+                    },
+                },
+                    
+
+                },
+            };
+        
+    </script>
+    
+
+</head>
+<body class="dark">
+    <header class="sticky top-0 z-50 w-full shadow-md bg-primary dark:bg-gray-900">
+        <div class= "container mx-auto pt-0 " >
+            <div class="flex justify-between items-center  px-4 text-white">
+                <h1 class="font-bold "><i class="fa-solid fa-mug-hot text-gray-100"></i><span> Brew</span></h1>
+                <nav class="hidden md:flex gap-6">
+                    <a href="#">Home</a>
+                    <a href="#">Menu</a>
+                    <a href="#">About Us </a>
+                    <a href="#">Blog</a>
+                    <a href="#">Contact</a>
+                </nav>
+
+                <div class="flex items-center gap-2">
+                    <button class="text-white"><i class="fa-solid fa-cart-arrow-down"></i></button>
+                    <button class="bg-yellow-600 text-white p-4 rounded m-2 dark:bg-gray-700 hover:underline">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </header>    
+
+    <main >
+        <section class=" shadow-md bg-[url('https://images.unsplash.com/photo-1509785307050-d4066910ec1e?q=80&w=1028&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')] h-[500px]   flex items-center">
+
+            <div class="container mx-auto px-4 py-12 text-white flex">
+               <div class="w-1/2"> <h1 class="text-6xl font-bold">Fresh Coffee <br><span class="text-yellow-600">Served Everyday</span></h1>
+                <p class="mt-4">Start your day with premium coffee. Made from premium beans roasted to perfection.</p>
+
+                <div class="mt-10  flex gap-10">
+                <button class="bg-yellow-600 text-white rounded p-2 hover:bg-yellow-200 hover:text-primary transition duration-300 ">Order Now</button>
+                <button class=" border text-white rounded p-2 hover:bg-secondary  transition duration-300 ">View Menu</button>
+
+                </div>
+                </div>
+
+                
+            </div>
+
+        </section>
+
+
+    <!-- services section -->
+     <section class="py-12 bg-primary dark:bg-gray-900 shadow-lg dark:text-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="bg-gray-200 rounded p-6 shadow-sm dark:bg-gray-800 flex ">
+                    <div class="bg-white  p-6 rounded-full flex items-center justify-center h-16 w-16"><i class="fas fa-shipping-fast text-2xl dark:text-gray-900"></i></div>
+                    <div class="mx-4"><h3 class=" text-xl font-semibold">Fast Shipping</h3>
+                    <p class="mt-3">Fast delivery services to your doorsteps.</p></div>
+                </div>
+                <div class="bg-gray-200 rounded p-6 shadow-sm dark:bg-gray-800 flex ">
+                    <div class="bg-white  p-6 rounded-full flex items-center justify-center h-16 w-16"><i class="fa-solid fa-medal dark:text-gray-900"></i></div>
+                    <div class="mx-4"><h3 class=" text-xl font-semibold">premium Quality</h3>
+                    <p class="mt-3">We only use finest coffee sourced from best farms around the world.</p></div>
+                </div>
+                <div class="bg-gray-200 rounded p-6 shadow-sm dark:bg-gray-800 flex ">
+                    <div class="bg-white  p-6 rounded-full flex items-center justify-center h-16 w-16"><i class="fa-solid fa-ranking-star dark:text-gray-900"></i></div>
+                    <div class="mx-4"><h3 class=" text-xl font-semibold">Best Experience</h3>
+                    <p class="mt-3">From brewing to packaging, we ensure you have the best coffee experience.</p></div>
+                </div>
+                
+
+                 
+            </div>
+
+        </div>
+
+     </section>
+
+<!-- popular picks -->
+     <section class="py-12 bg-primary  dark:bg-gray-900 dark:text-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center text-white "><h2 class="font-semibold text-4xl">Our Popular picks</h2></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-6">
+                <!-- card -->
+                 <div class="bg-white rounded-xl shadow-md hover:-translate-y-2 hover:shadow-xl transition duration-300 overflow-hidden">
+                    <div class="relative">
+                        <img class="w-full h-48 object-cover -center" src="https://plus.unsplash.com/premium_photo-1674327105074-46dd8319164b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+                    </div>
+                    <div class="p-4 dark:bg-gray-800">
+                        <h3 class="font-semibold text-lg mb-1">Cappuccino</h3>
+                        <div class="flex text-yellow-300 mb-2 items-center">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <h3 class="text-black dark:text-gray-100 ml-2 ">(124)</h3>
+                        </div>
+
+                        <div class="pr-4 font-semibold">
+                            <p>Smooth espresso with steamed milk and touch of foam.</p>
+                        </div>
+
+                        <div class="flex items-center justify-between mt-4">
+                            <h3 class="text-yellow-600 font-semibold text-xl">$3.49</h3>
+                            <button class=" border border-yellow-500 hover:bg-primary hover:text-white p-2 rounded-xl"><i class="fa-solid fa-cart-shopping"></i><span class="ml-2">Add to cart</span></button>
+                        </div>
+                    </div>
+                 </div>
+
+
+                  <div class="bg-white rounded-xl shadow-md hover:-translate-y-2 hover:shadow-xl transition duration-300 overflow-hidden">
+                    <div class="relative">
+                        <img class="w-full h-48 object-cover -center" src="https://images.unsplash.com/photo-1579888071069-c107a6f79d82?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+                    </div>
+                    <div class="p-4 dark:bg-gray-800">
+                        <h3 class="font-semibold text-lg mb-1">Iced Latte</h3>
+                        <div class="flex text-yellow-300 mb-2 items-center">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half"></i>
+                            <h3 class="text-black ml-2 dark:text-gray-100">(300)</h3>
+                        </div>
+
+                        <div class="pr-4 font-semibold">
+                            <p>Chilledespresso with chilled milk, simple syrup, and ice cubes for a refreshing taste.</p>
+                        </div>
+
+                        <div class="flex items-center justify-between mt-4">
+                            <h3 class="text-yellow-600 font-semibold text-xl">$3.49</h3>
+                            <button class="border border-yellow-500 hover:bg-primary hover:text-white p-2 rounded-xl"><i class="fa-solid fa-cart-shopping"></i><span class="ml-2">Add to cart</span></button>
+                        </div>
+                    </div>
+                 </div>
+
+
+                  <div class="bg-white rounded-xl shadow-md hover:-translate-y-2 hover:shadow-xl transition duration-300 overflow-hidden">
+                    <div class="relative">
+                        <img class="w-full h-48 object-cover -center" src="https://images.unsplash.com/photo-1664142638093-9a78da96c425?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+                    </div>
+                    <div class="p-4 dark:bg-gray-800">
+                        <h3 class="font-semibold text-lg mb-1">Espresso</h3>
+                        <div class="flex text-yellow-300 mb-2 items-center">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half"></i>
+                            <h3 class="text-black ml-2 dark:text-gray-100">(34)</h3>
+                        </div>
+
+                        <div class="pr-4 font-semibold">
+                            <p>Strong, bold and full of rich espresso flavour.</p>
+                        </div>
+
+                        <div class="flex items-center justify-between mt-4">
+                            <h3 class="text-yellow-600 font-semibold text-xl">$3.49</h3>
+                            <button class="border border-yellow-500 hover:bg-primary hover:text-white p-2 rounded-xl"><i class="fa-solid fa-cart-shopping"></i><span class="ml-2">Add to cart</span></button>
+                        </div>
+                    </div>
+                 </div>
+
+
+
+                  <div class="bg-white rounded-xl shadow-md hover:-translate-y-2 hover:shadow-xl transition duration-300 overflow-hidden">
+                    <div class="relative">
+                        <img class="w-full h-48 object-cover -center" src="https://images.unsplash.com/photo-1632845407875-10b4d85e6bf8?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+                    </div>
+                    <div class="p-4 dark:bg-gray-800">
+                        <h3 class="font-semibold text-lg mb-1">Mocha</h3>
+                        <div class="flex text-yellow-300 mb-2 items-center">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half"></i>
+                            <h3 class="text-black ml-2 dark:text-gray-100">(1000)</h3>
+                        </div>
+
+                        <div class="pr-4 font-semibold">
+                            <p>Perfect Blend espresso and coffee.</p><br>
+                        </div>
+
+                        <div class="flex items-center justify-between mt-4">
+                            <h3 class="text-yellow-600 font-semibold text-xl">$3.49</h3>
+                            <button class="border border-yellow-500 hover:bg-primary hover:text-white p-2 rounded-xl"><i class="fa-solid fa-cart-shopping"></i><span class="ml-2">Add to cart</span></button>
+                        </div>
+                    </div>
+                 </div>
+            </div>
+        </div>
+
+
+     </section>
+
+<!-- reviews ection -->
+     <section class="py-12 bg-primary dark:bg-gray-900 shadow-lg">
+        <div class="container mx-auto px-4">
+            <h2 class="font-semibold text-4xl text-white text-center">What Our Customer Say</h2>
+            <div class="grid grid-cols-1 mt-6 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- card -->
+                <div class="flex bg-gray-100 p-5 rounded-2xl shadow-md dark:bg-gray-800 dark:text-gray-100">
+                    <div class="rounded-full  flex-shrink-0 overflow-hidden h-12 w-12" ><img src="lana.jpg" class=" object-cover block h-full w-full" alt=""></div>
+                    <div class="ml-5 ">
+                        <h4 class="font-bold">Lana Del Ray</h4>
+                        <div class="flex text-yellow-300 mb-6 mt-2 items-center">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>The staffs are cheerful and all orders meets the time expectation. Really loved the taste and experience.</p>
+                    </div>
+                </div>
+
+                <!-- card -->
+                <div class="flex bg-gray-100 p-5 rounded-2xl shadow-md dark:bg-gray-800 dark:text-gray-100">
+                    <div class="rounded-full  flex-shrink-0 overflow-hidden h-12 w-12" ><img src="lana.jpg" class=" object-cover block h-full w-full" alt=""></div>
+                    <div class="ml-5 ">
+                        <h4 class="font-bold">Lana Del Ray</h4>
+                        <div class="flex text-yellow-300 mb-6 mt-2 items-center">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>The staffs are cheerful and all orders meets the time expectation. Really loved the taste and experience.</p>
+                    </div>
+                </div>
+
+                <!-- card -->
+                <div class="flex bg-gray-100 p-5 rounded-2xl shadow-md dark:bg-gray-800 dark:text-gray-100">
+                    <div class="rounded-full  flex-shrink-0 overflow-hidden h-12 w-12" ><img src="lana.jpg" class=" object-cover block h-full w-full" alt=""></div>
+                    <div class="ml-5 ">
+                        <h4 class="font-bold">Lana Del Ray</h4>
+                        <div class="flex text-yellow-300 mb-6 mt-2 items-center">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>The staffs are cheerful and all orders meets the time expectation. Really loved the taste and experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+<!-- newsletter -->
+     <section class="py-12 w-full bg-gray-700 ">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col gap-6 lg:flex-row justify-between ">
+                <div class="flex gap-6 ">
+                    <div class="bg-gray-200 rounded-3xl items-center p-4 text-4xl"><i class="fa-solid fa-envelope "></i></div>
+                    <div class=" text-gray-100 "><h3 class="text-4xl font-semibold">Subscribe to Our Newsletter</h3>
+                        <p class="mt-4 text-lg">Get the latest offers, updates and coffee tips straight to your inbox</p>
+                    </div>
+                </div>
+
+                <div class=" ">
+                    <form action="" class="flex flex-col gap-2 md:flex-row items-center gap-2 ">
+                        <input type="text" class="text-3xl  rounded-xl p-2 text-2xl" placeholder="Enter Your Email Here">
+                        <button class="bg-yellow-600 dark:bg-gray-800 hover:underline  rounded-xl p-2 h-12 text-gray-100">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+
+
+        </div>
+     </section>
+
+
+     <footer class="py-12 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
+                <div>
+                    <h2 class=" font-bold text-4xl"><i class="fa-solid fa-mug-hot text-gray-100"></i> <span class="text-secondary">Brew</span></h2>
+                    <p class="ml-14 mt-4 text-lg text-gray-100">Good Coffee. Good Day <br> Every Single Day.</p>
+                </div>
+
+                <div class="text-gray-100">
+                    <h2 class="font-bold text-2xl mb-3">Quick Links</h2>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Menu</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="text-gray-100">
+                    <h2 class="font-bold text-2xl mb-3">Customer Service</h2>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping and Delivery</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Terms and Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="text-gray-100">
+                    <h2 class="font-bold text-2xl mb-3">Contact Us</h2>
+                    <ul>
+                        <li class="mb-3"><i class="fa-solid fa-location-dot"></i> <span>Pandubazar , 6 , Suryabinayak</span></li>
+                        <li class="mb-3"><i class="fa-solid fa-phone"></i><span>  9876545455</span></li>
+                        <li class="mb-3"><a href="#"><i class="fa-solid fa-envelope"></i><span>  Brew@gmail.com</span></a></li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+     </footer>
+
+    </main>
+</body>
+</html>
